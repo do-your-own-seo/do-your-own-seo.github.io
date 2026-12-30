@@ -1,0 +1,17 @@
+_id: 3ea011d0-044c-11f2-84ab-3fc643f7e21f
+lang: en
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+url: 'https://videoenhancer.app'
+message: >-
+  Great DIY audit checklist—especially pairing bookmarklets with Core Web Vitals
+  checks. One recurring LCP bottleneck we catch in technical audits is
+  unoptimized hero `<video>` MP4s (`50+ MB` exports with the `moov` atom at EOF
+  so mobile browsers cannot decode frame 1 until late). Re-encoding loops with
+  `H.264 CRF 23 -movflags +faststart -an` typically cuts `4K` payload ~73%
+  (`PSNR ~42 dB`) with instant start. (Disclosure: I work on VideoEnhancer — our
+  free [browser CRF 23 video
+  compressor](https://videoenhancer.app/video-compress) automates that
+  `+faststart` pass).
+replying_to: ''
+date: '2026-12-30T12:26:32.252Z'
